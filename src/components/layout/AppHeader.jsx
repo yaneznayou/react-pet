@@ -34,6 +34,7 @@ export default function AppHeader() {
     function handleSelect(value) {
         setCoin(crypto.find((c) => c.id === value))
         setModal(true)
+        setSelect(false)
     }
 
     return (
